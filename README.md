@@ -1,27 +1,12 @@
-# Minimal Mistakes remote theme starter
+# Self-Introduction
 
-Click [**Use this template**](https://github.com/mmistakes/mm-github-pages-starter/generate) button above for the quickest method of getting started with the [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes).
+Self-motivated and detail-minded Accounting and Finance student eager to get exposure to diverse areas of the business industry. Passionate about applying strong analytical, financial, and accounting skills to support effective business decision-making and gain hands-on experience in financial operations.
 
-Contains basic configuration to get you a site with:
+# Projects
 
-- Sample posts.
-- Sample top navigation.
-- Sample author sidebar with social links.
-- Sample footer links.
-- Paginated home page.
-- Archive pages for posts grouped by year, category, and tag.
-- Sample about page.
-- Sample 404 page.
-- Site wide search.
+### Director Tenure and Board Refreshment:
+The project examines whether longer-serving directors help or hurt US firms by acting as better advisors through accumulated experience or weaker monitors due to closeness to management, and how director tenure and board turnover relate to earnings quality and subsequent 12-month stock returns.
+* [Live Report](https://halooo1234.github.io/Director-Tenure-and-Board-Refreshment/)
+* [GitHub Repository](https://github.com/halooo1234/Director-Tenure-and-Board-Refreshment)
 
-Replace sample content with your own and [configure as necessary](https://mmistakes.github.io/minimal-mistakes/docs/configuration/).
 
----
-
-## Troubleshooting
-
-If you have a question about using Jekyll, start a discussion on the [Jekyll Forum](https://talk.jekyllrb.com/) or [StackOverflow](https://stackoverflow.com/questions/tagged/jekyll). Other resources:
-
-- [Ruby 101](https://jekyllrb.com/docs/ruby-101/)
-- [Setting up a Jekyll site with GitHub Pages](https://jekyllrb.com/docs/github-pages/)
-- [Configuring GitHub Metadata](https://github.com/jekyll/github-metadata/blob/master/docs/configuration.md#configuration) to work properly when developing locally and avoid `No GitHub API authentication could be found. Some fields may be missing or have incorrect data.` warnings.
